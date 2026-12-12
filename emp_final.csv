@@ -1,0 +1,101 @@
+empid,city,sal,age,dob,dept,firstname,lastname
+E001,New York,73400,29,1996-08-12,Finance,John,Adams
+E002,Los Angeles,81200,34,1991-04-23,HR,Sarah,Miller
+E003,Chicago,65400,41,1984-02-11,Engineering,Michael,Brown
+E004,Houston,58900,27,1998-06-04,Marketing,Emily,Davis
+E005,Phoenix,91300,45,1980-09-19,IT,Daniel,Wilson
+E006,Philadelphia,70200,31,1994-12-05,Sales,Ashley,Johnson
+E007,San Antonio,62300,26,1999-03-14,Engineering,Matthew,Lee
+E008,San Diego,84500,38,1987-05-22,Finance,Amanda,Taylor
+E009,Dallas,57700,25,2000-11-09,HR,Ryan,Harris
+E010,San Jose,66800,33,1992-07-30,IT,Olivia,Martin
+E011,Austin,73900,36,1989-10-28,Marketing,Ethan,Clark
+E012,Jacksonville,82100,40,1985-01-16,Sales,Grace,Lewis
+E013,Fort Worth,69300,28,1997-04-02,Engineering,Jacob,Young
+E014,Columbus,55900,24,2001-02-08,Finance,Victoria,Hall
+E015,Charlotte,90400,42,1983-06-19,IT,Noah,King
+E016,San Francisco,77200,30,1995-09-03,Marketing,Chloe,Wright
+E017,Indianapolis,61300,27,1998-12-14,HR,Lucas,Scott
+E018,Seattle,88700,39,1986-03-21,Engineering,Natalie,Green
+E019,Denver,54400,23,2002-01-11,Sales,Andrew,Adams
+E020,Washington,76600,34,1991-08-29,Finance,Sofia,Baker
+E021,Boston,71800,32,1993-05-10,Engineering,Henry,Rivera
+E022,El Paso,69200,31,1994-04-27,IT,Lily,Gonzalez
+E023,Detroit,81900,43,1982-09-24,Marketing,Christopher,Nelson
+E024,Nashville,57800,26,1999-02-05,Finance,Aria,Carter
+E025,Memphis,64500,29,1996-10-17,HR,Isaac,Mitchell
+E026,Portland,90200,37,1988-03-30,Sales,Zoe,Perez
+E027,Oklahoma City,61100,28,1997-12-22,Engineering,Elijah,Roberts
+E028,Las Vegas,84700,35,1990-11-25,IT,Hannah,Turner
+E029,Louisville,56900,25,2000-06-15,Marketing,Jack,Phillips
+E030,Baltimore,75600,33,1992-09-20,Finance,Nora,Campbell
+E031,Milwaukee,69300,30,1995-03-28,Sales,William,Parker
+E032,Albuquerque,88500,41,1984-08-02,HR,Riley,Evans
+E033,Tucson,65200,27,1998-05-14,Engineering,Logan,Edwards
+E034,Fresno,91200,38,1987-12-09,IT,Penelope,Collins
+E035,Sacramento,57400,24,2001-01-22,Marketing,Jayden,Stewart
+E036,Kansas City,79800,36,1989-06-10,Finance,Layla,Sanchez
+E037,Atlanta,83300,39,1986-03-03,Engineering,David,Morris
+E038,Omaha,62100,26,1999-09-27,HR,Audrey,Rogers
+E039,Colorado Springs,70700,28,1997-02-19,IT,Joseph,Reed
+E040,Raleigh,56200,23,2002-05-11,Sales,Scarlett,Cook
+E041,Miami,74300,35,1990-10-04,Marketing,Samuel,Morgan
+E042,Virginia Beach,86700,40,1985-04-06,Finance,Victoria,Bell
+E043,Oakland,79900,37,1988-01-25,Engineering,James,Murphy
+E044,Minneapolis,58300,27,1998-11-07,HR,Eleanor,Bailey
+E045,Tulsa,90200,42,1983-07-15,IT,Anthony,Rivera
+E046,Arlington,65500,29,1996-12-13,Sales,Stella,Cooper
+E047,New Orleans,71200,31,1994-08-18,Finance,Benjamin,Richardson
+E048,Wichita,59800,25,2000-03-10,Marketing,Lucy,Cox
+E049,Tampa,68800,32,1993-09-08,Engineering,Mason,Howard
+E050,Cleveland,75400,34,1991-06-01,HR,Claire,Ward
+E051,Anaheim,80400,36,1989-04-17,IT,Leo,Torres
+E052,Aurora,62400,27,1998-07-14,Finance,Hailey,Peterson
+E053,Honolulu,91500,45,1980-05-20,Sales,Wyatt,Gray
+E054,Santa Ana,53200,23,2002-10-06,Marketing,Sadie,Ramirez
+E055,Riverside,74900,33,1992-11-19,Engineering,Julian,James
+E056,Corpus Christi,68900,30,1995-01-31,HR,Maya,Watson
+E057,Irvine,85700,38,1987-02-28,IT,Grayson,Brooks
+E058,Stockton,57900,24,2001-09-04,Finance,Ellie,Kelly
+E059,Cincinnati,62300,28,1997-05-06,Marketing,Oliver,Sanders
+E060,St. Louis,78900,35,1990-02-14,Engineering,Addison,Price
+E061,Pittsburgh,71200,32,1993-11-03,Sales,Adam,Bennett
+E062,Lexington,56300,25,2000-01-25,Finance,Arianna,Wood
+E063,Anchorage,87700,39,1986-06-22,IT,Jonathan,Barnes
+E064,Plano,64600,26,1999-10-15,HR,Naomi,Ross
+E065,Lincoln,77300,30,1995-03-17,Engineering,Thomas,Henderson
+E066,Orlando,85400,37,1988-07-13,Marketing,Elena,Coleman
+E067,Durham,69500,29,1996-02-09,Sales,Owen,Jenkins
+E068,Jersey City,58100,24,2001-11-29,Finance,Ruby,Perry
+E069,Chula Vista,83200,35,1990-05-25,IT,Charles,Powell
+E070,Fort Wayne,60300,27,1998-04-12,HR,Piper,Long
+E071,St. Paul,74400,33,1992-08-02,Engineering,Caleb,Patterson
+E072,Toledo,56600,23,2002-07-19,Marketing,Savannah,Hughes
+E073,Newark,69800,31,1994-12-21,Finance,Aaron,Flores
+E074,Henderson,91700,41,1984-03-29,Engineering,Brooklyn,Bryant
+E075,Greensboro,63900,28,1997-06-16,Sales,Isaiah,Fisher
+E076,Lincoln,58200,25,2000-09-13,HR,Anna,Hamilton
+E077,Buffalo,72400,32,1993-02-02,IT,Nolan,Graham
+E078,Chandler,80300,34,1991-10-30,Marketing,Allison,Sullivan
+E079,Reno,64700,26,1999-08-28,Finance,Connor,Wallace
+E080,Laredo,89700,38,1987-09-07,Engineering,Aaliyah,West
+E081,Madison,71300,29,1996-04-26,Sales,Dylan,Cole
+E082,Lubbock,55900,24,2001-12-03,HR,Julia,Stone
+E083,Garland,86100,40,1985-03-05,IT,Christian,Warren
+E084,Glendale,61200,27,1998-10-20,Finance,Violet,Bishop
+E085,Hialeah,71800,31,1994-05-12,Engineering,Adrian,Patterson
+E086,Baton Rouge,59100,26,1999-01-09,Marketing,Clara,Morales
+E087,Chesapeake,77400,30,1995-02-18,Sales,Evan,Watts
+E088,Scottsdale,82100,36,1989-12-28,Finance,Lucy,Fitzgerald
+E089,North Las Vegas,90400,42,1983-11-06,IT,Gabriel,Bryant
+E090,Fremont,55300,23,2002-03-23,HR,Stella,Newman
+E091,Irving,68300,28,1997-09-19,Engineering,Carter,Lowe
+E092,Boise,76900,33,1992-07-01,Marketing,Lydia,Fleming
+E093,Birmingham,60200,27,1998-11-26,Finance,Brayden,Holt
+E094,Spokane,64800,29,1996-08-05,Sales,Bella,Barber
+E095,Richmond,83400,37,1988-02-14,IT,Jordan,Stevenson
+E096,Des Moines,58300,24,2001-05-30,HR,Elise,Hardy
+E097,Modesto,72800,32,1993-04-03,Engineering,Camden,Bush
+E098,Fayetteville,75600,34,1991-01-28,Marketing,Madeline,Abbott
+E099,Shreveport,69100,30,1995-06-09,Finance,Robert,Drake
+E100,Akron,82300,38,1987-10-01,IT,Aurora,Briggs
